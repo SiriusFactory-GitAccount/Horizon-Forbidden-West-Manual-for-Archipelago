@@ -418,3 +418,7 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 2. Added Acitivtysanity
 3. Small bugfixes (don't remember all of them, but I put "Rollerback_First_Kill" in "Post_Eye_of_the_Earth" from "Post_Embassy" and put the sheerside HG into "Post_The_broken_Sky" from "Post_Eye_of_the_Earth")
 4. Small balance changes (like putting some large machine first kills behind Faros Tomb)
+
+### 1.0.9 (Upcoming)
+1. Survey_Drone_Plainsong_047_Collected no longer requires the igniter (it is moved from Post_Deaths_Door to Post_Embassy)
+2. Removed the Item Damage_Sawtooth
