@@ -323,6 +323,46 @@ These Stages classify the Quest Levels for Weapons. This means the following:
       4. The Memorial Grove and The Arena are located in Runners Wild AND The Raintrace. Since Runners Wild is required for completing Eye of the Earth, I will not add a region requirement for those
       5. I will go with the least effort possible, meaning that if the logic region already has the geographical region requirement, I will not put it in the region requirements
    4. Also added Activitysanity, which locks activities behind unlock items, hopefully also reducing sphere sizes
+ 5. V 1.0.9 fixes some issues, unifies things for machine kills and introduces speedrun mode. I will also fix the Broken Sky issue and progressify main quests with an option to disable it. Furthermore, some sanity things will be changed. Further, Gauntlet Run Sanity is introduced. Weaponsanity also gets more weapons.
+   1. Killing large machines should only be expected to be done alone after Faros Tomb
+   2. Killing large apex machines should only be expected to be done alone after GEMINI
+   3. "done alone" means mostly outside of quests. For example, the tideripper first kill is expected in Sea of Sands (because you have the assistance of Morlund's crew), but everything that requires tideripper components is after Faros Tomb, because in order to farm Tiderippers, you need to be able to kill them alone
+   4. What does this mean concretely?
+      1. The Completion of Caulron Kappa is moved after GEMINI, because you need to kill an apex tideripper on your own.
+      2. Rockbreaker First Kill, Breaking Even (+Weapon), Broken Locks and Boom or Bust (+Weapon) all move to after Faros Tomb
+      3. The Shellsnapper first kill without a quest moves to Post Faros Tomb
+      4. The Stormbird first kill without lofty ambitions moves to Post Faros Tomb. Also, Burden of Command moves there.
+      5. The Behemoth first kill moves to Post Faros Tomb/Blood for Blood. Reinforced Components moves to Post Faros Tomb.
+      6. The Mounted Combat Trial moves to Post Faros Tomb.
+   5. What even is the Broken Sky Issue? Well, a lot of locations are placed at Post_The_Broken_Sky, although they can be accessed without the quest. This update aims to change that. Since Regionsanity exists, we no longer need this to decrease sphere sizes. So, we're going to change that. This affects the following locations:
+      1. Sheerside Mountains Hunting grounds
+      2. Gauntlet Runs (Bonewhite Tear, The Stillsands) (+Weapon)
+      3. Rebel Outpost Bonewhite Tear (no, this is not post faros tomb because of the fireclaw, it is pretty easy to avoid that one by using stealth)
+      4. Rebel Outpost The Greypeak
+      5. Rebel Camp Breached Rock (and, by extension, Rebel Camp First Forge +Weapon) 
+      6. Blackbox Bonewhite Tear
+      7. Survey Drone The Greypeak and Sheerside Mountains
+      8. Totem of War
+      9. Frostclaw and Scorcher First Kill
+      10. Bellowblast Spike Thrower, Exacting Sharpshot Bow
+      11. Cliffwatch, Stone Crest Strike Boards
+      12. Sunken Cavern Sheerside Mountains East
+   6. What does progressifying main quests mean? Well, right now, it could happen that you are stuck because you are missing "To_The_Brink_Unlocked". Meanwhile, the others in your sync unlock everything for you, so when you get that item, you need to complete everything up to the burning shores. This aims to help. Instead of one item per quest, now, the item "Progressive_Main_Quest" exists, which unlocks the next main quest.
+      1. What's the order for Sub-Functions? AETHER, POSEIDON, DEMETER.
+      2. There are 13 (12 Quests + Epilogue) Progressive Main Quest Items for the base game and an additional 5 for the Burning Shores. While they are a different item, they are functionally the same.
+      3. There will be an option to disable this. All currently existing main quest items will be renamed and events with the old names will be created for each.
+   7. Region- and Activitysanity will now be on by default.
+   8. Gauntlet Run Sanity is being introduced, because I know that many members of the community (including me) find them annoying. Plus, because of loading times, they are a pain on HDD's.
+   9. Weapon- and Outfitsanity now gets the weapons and outfits from Hunting Grounds and Arena Challenges.
+      1. Originally, this did not exist because it's a pain to code with dynamic hunting grounds orders, different medal amounts etc. But now, since events exist, I can streamline the process heavily.
+      2. Important Note: These things need to be bought from top to bottom, first weapons, then outfits.
+      3. Arena Items are just put in the logic region you need to complete to get the item. Also, they get the ZDebug_Arena_Item tag for easy removal when playing without the arena
+         1. Everything up to and including Grim Prospects     gives 81  Medals in total (1 Weapon )
+         2. Everything up to and including Stormy Weather     gives 182 Medals in total (2 Weapons)
+         3. Everything up to and including Shimmering Menace  gives 254 Medals in total (3 Weapons)
+         4. Everything up to and including Ancient Corruption gives 302 Medals in total (3 Weapons + 1 Outfit )
+         5. Everything up to and including The Frozen Wilds   gives 366 Medals in total (3 Weapons + 2 Outfits)
+         6. Everything up to and including Apex Predators     gives 497 Medals in total (3 Weapons + 3 Outfits)
 
 ## Version History and Patch Notes
 
@@ -422,3 +462,4 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 ### 1.0.9 (Upcoming)
 1. Survey_Drone_Plainsong_047_Collected no longer requires the igniter (it is moved from Post_Deaths_Door to Post_Embassy)
 2. Removed the Item Damage_Sawtooth
+3. Fireclaw_First_Kill now can be aquired via The Blood Choke (TODO)
