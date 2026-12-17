@@ -491,3 +491,4 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 6. Added the special items as visible events
 7. Arena Weapons can now be aquired too in Weaponsanity gamemodes
 8. Moved some locations requiring killing large machines to later in the game. More info in the thought log.
+9. Added an unlock item for devotee outposts. In his wake requires this item too
