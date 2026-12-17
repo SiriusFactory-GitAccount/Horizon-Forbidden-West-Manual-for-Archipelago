@@ -473,7 +473,7 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 1. Survey_Drone_Plainsong_047_Collected no longer requires the igniter (it is moved from Post_Deaths_Door to Post_Embassy)
 2. Removed the Item Damage_Sawtooth
 3. Fireclaw_First_Kill now can be aquired via The Blood Choke
-4. Carja Blazon now requires having Rebel Camps unlocked
+4. Carja Blazon and Piercing Sharpshot Bow now require having Rebel Camps unlocked
 5. Ancient Relics now requires having Salvage Contracts unlocked
 6. Need to know now requires Need_to_know_Unlocked
 7. Rebel Outpost Bonewhite Tear now needs Rebel Outposts Unlocked instead of Rebel Camps Unlocked
@@ -492,3 +492,4 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 7. Arena Weapons can now be aquired too in Weaponsanity gamemodes
 8. Moved some locations requiring killing large machines to later in the game. More info in the thought log.
 9. Added an unlock item for devotee outposts. In his wake requires this item too
+10. Weapons that are aquired via shopping are now prehinted
