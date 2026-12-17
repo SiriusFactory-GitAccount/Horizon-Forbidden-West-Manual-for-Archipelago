@@ -481,7 +481,7 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 9. Shell Walker First Kill can now be aquired through Cauldron MU too (in addition to Eye of the Earth and Salvage Contracts)
 10. Explosive Tripcaster can now be aquired without completing To the Brink. Same goes for the Hunting Grounds Trials in the Daunt (These unlock after saving thurlis, credits go to nicopico2014 on discord)
 11. Instead of adding Gold Ingots to the Item Pool, the default filler is now replaced with gold ingots to avoid issues with more items than locations. Some gold persists though
-12. Gauntlet Run The Dry Yearn now requires having Gauntlet runs unlocked
+12. Gauntlet Run The Dry Yearn now requires having Gauntlet runs unlocked. The other gauntlet runs now require The Raintrace Key, because that GR has to be completed first
 #### Changes and new Features
 1. Region- and activitysanity is now on by default, checking the box disables the feature.
 2. Main Quests are now unlocked in order, with an option to disable it
