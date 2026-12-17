@@ -323,7 +323,7 @@ These Stages classify the Quest Levels for Weapons. This means the following:
       4. The Memorial Grove and The Arena are located in Runners Wild AND The Raintrace. Since Runners Wild is required for completing Eye of the Earth, I will not add a region requirement for those
       5. I will go with the least effort possible, meaning that if the logic region already has the geographical region requirement, I will not put it in the region requirements
    4. Also added Activitysanity, which locks activities behind unlock items, hopefully also reducing sphere sizes
- 5. V 1.0.9 fixes some issues, unifies things for machine kills and introduces speedrun mode. I will also fix the Broken Sky issue and progressify main quests with an option to disable it. Furthermore, some sanity things will be changed. Further, Gauntlet Run Sanity is introduced. Weaponsanity also gets more weapons.
+11. V 1.0.9 fixes some issues, unifies things for machine kills and introduces speedrun mode. I will also fix the Broken Sky issue and progressify main quests with an option to disable it. Furthermore, some sanity things will be changed. Further, Gauntlet Run Sanity is introduced. Weaponsanity also gets more weapons.
    1. Killing large machines should only be expected to be done alone after Faros Tomb
    2. Killing large apex machines should only be expected to be done alone after GEMINI
    3. "done alone" means mostly outside of quests. For example, the tideripper first kill is expected in Sea of Sands (because you have the assistance of Morlund's crew), but everything that requires tideripper components is after Faros Tomb, because in order to farm Tiderippers, you need to be able to kill them alone
@@ -363,6 +363,15 @@ These Stages classify the Quest Levels for Weapons. This means the following:
          4. Everything up to and including Ancient Corruption gives 302 Medals in total (3 Weapons + 1 Outfit )
          5. Everything up to and including The Frozen Wilds   gives 366 Medals in total (3 Weapons + 2 Outfits)
          6. Everything up to and including Apex Predators     gives 497 Medals in total (3 Weapons + 3 Outfits)
+      4. Each Hunting Ground Medal will get its own event, but everything will be put in the same category. The locations then are based off of the amount of events checked.
+      5. Well, looks like Hunting Grounds medal rewards are not on the wiki yet, so it will need to wait for the next update. Sadge.
+  10. Speedrun Mode. Credits for the first 5 of these strats goes to actualuse on Discord. This will not change the combat difficulty, but it will expect you to use speedrun strats/glitches.
+      1. All Relic Ruins can be completed as soon as you have access to them.
+      2. The Black Box Jagged Deep can be accessed without the Diving Mask (Thallassophobia Release is probably needed though)
+      3. The Black Box "The Promotory" can be accessed without the vine cutter (apparently, this is very annoying)
+      4. The Diving Mask can be aquired without killing glinthawks (because the machine parts can come from any machine)
+      5. "Colleague and Key" can be completed without killing clamberjaws
+      6. The Melee pit and Strike Player in The Bulwark can be accessed without The Broken Sky Unlocked (climb ub the mountain on the path you use during A Soldiers March and glide down)
 
 ## Version History and Patch Notes
 
@@ -460,6 +469,24 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 4. Small balance changes (like putting some large machine first kills behind Faros Tomb)
 
 ### 1.0.9 (Upcoming)
+#### Bugfixes
 1. Survey_Drone_Plainsong_047_Collected no longer requires the igniter (it is moved from Post_Deaths_Door to Post_Embassy)
 2. Removed the Item Damage_Sawtooth
-3. Fireclaw_First_Kill now can be aquired via The Blood Choke (TODO)
+3. Fireclaw_First_Kill now can be aquired via The Blood Choke
+4. Carja Blazon now requires having Rebel Camps unlocked
+5. Ancient Relics now requires having Salvage Contracts unlocked
+6. Need to know now requires Need_to_know_Unlocked
+7. Rebel Outpost Bonewhite Tear now needs Rebel Outposts Unlocked instead of Rebel Camps Unlocked
+8. The Unlock Items for Pangea Figurines, Delvers Trinkets and Aerial Captures now are removed with burning shores disabled. Same thing for Damage_Horus
+9. Shell Walker First Kill can now be aquired through Cauldron MU too (in addition to Eye of the Earth and Salvage Contracts)
+10. Explosive Tripcaster can now be aquired without completing To the Brink. Same goes for the Hunting Grounds Trials in the Daunt (These unlock after saving thurlis, credits go to nicopico2014 on discord)
+11. Instead of adding Gold Ingots to the Item Pool, the default filler is now replaced with gold ingots to avoid issues with more items than locations. Some gold persists though
+#### Changes and new Features
+1. Region- and activitysanity is now on by default, checking the box disables the feature.
+2. Main Quests are now unlocked in order, with an option to disable it
+3. Introduced Speedrun Mode
+4. Added an option to disable Gauntlet Runs
+5. Moved many locations in the Sheerside Mountains to "Post_Eye_of_the_Earth" (from "Post_The_Broken_Sky")
+6. Added the special items as visible events
+7. Arena Weapons can now be aquired too in Weaponsanity gamemodes
+8. Moved some locations requiring killing large machines to later in the game. More info in the thought log.
