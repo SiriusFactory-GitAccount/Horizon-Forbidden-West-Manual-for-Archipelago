@@ -482,14 +482,15 @@ My first tests revealed many flaws in my logic. You sometimes are expected to do
 10. Explosive Tripcaster can now be aquired without completing To the Brink. Same goes for the Hunting Grounds Trials in the Daunt (These unlock after saving thurlis, credits go to nicopico2014 on discord)
 11. Instead of adding Gold Ingots to the Item Pool, the default filler is now replaced with gold ingots to avoid issues with more items than locations. Some gold persists though
 12. Gauntlet Run The Dry Yearn now requires having Gauntlet runs unlocked. The other gauntlet runs now require The Raintrace Key, because that GR has to be completed first
+13. Scalding Spike Thrower, Pyre Hunter Bow and Icefire Blastsling now no longer require having the arena unlocked, since the merchant is accessible without that (@Nicopico2014)
 #### Changes and new Features
 1. Region- and activitysanity is now on by default, checking the box disables the feature.
 2. Main Quests are now unlocked in order, with an option to disable it
 3. Introduced Speedrun Mode
 4. Added an option to disable Gauntlet Runs
 5. Moved many locations in the Sheerside Mountains to "Post_Eye_of_the_Earth" (from "Post_The_Broken_Sky")
-6. Added the special items as visible events
+6. Added the special items (like the Vine Cutter) as visible events
 7. Arena Weapons can now be aquired too in Weaponsanity gamemodes
 8. Moved some locations requiring killing large machines to later in the game. More info in the thought log.
-9. Added an unlock item for devotee outposts. In his wake requires this item too
+9. Added an unlock item for devotee outposts. In his Wake requires this item too
 10. Weapons that are aquired via shopping are now prehinted
