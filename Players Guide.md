@@ -120,12 +120,16 @@ This is how to setup and use this apworld
 
 ### Speedrun Mode
 - Expects the player to be able to do some speedrun skips. List of expected skips:
-  1. Relic Ruins are completable as soon as you can get to them
-  2. Black Box "Jagged Deep" is completable without the diving mask
-  3. Black Box "The Promotory" is completable without the vine cutter (this apparently is very annoying)
-  4. The Diving Mask can be unlocked with machine parts from any bellowback/longleg
-  5. The Contract "Colleague and Key" can be completed without killing the clamberjaws
+  1. Relic Ruins are completable as soon as you can get to them (@actualuse)
+  2. Black Box "Jagged Deep" is completable without the diving mask (@actualuse)
+  3. Black Box "The Promotory" is completable without the vine cutter (this apparently is very annoying) (@actualuse)
+  4. The Diving Mask can be unlocked with machine parts from any bellowback/longleg (@actualuse)
+  5. The Contract "Colleague and Key" can be completed without killing the clamberjaws (@actualuse)
   6. The Melee Pit, Strike Player and Merchant in The Bulwark can be accessed without the main quest "The Broken Sky"
+  7. All Signal Lenses can be collected without a side quest (run past or climb around) (@Nicopico2014 @actualuse)
+  8. The Whisper Hunter Bow can be collected without Shadow in the West (@Nicopico2014)
+  9. Shadow in the West can be completed without damaging scrappers or longlegs. Same goes for the Ravager First Kill here.
+  10. Relic Ruin Dunehollow (Gizmo) can be completed without the side quest
 
 ### Cauldronsanity
 
